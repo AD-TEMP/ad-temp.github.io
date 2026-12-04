@@ -2,36 +2,98 @@
 
 <head>
 <style>
-h1 {
-font-family:Bahnschrift;
-font-size: 400%;
-}
-p {
-font-family:Bahnschrift;
-font-size: 200%;
-}
-p2{
-font-family:Bahnschrift;
-color: orange;
-}
-p3{
-font-family:Bahnschrift;
-font-size: 200%;
-}
-a {
-font-family:Bahnschrift;
-}
-img {
-height:40%;
-width:auto;
+
+@font-face
+{
+	font-family: fake-receipt;
+	src: url(Fake-Receipt.otf);
 }
 
-.gameDiv
+@font-face
 {
-display:block
-width: 100%;
-height: 100%
+	font-family: bank;
+	src: url(F25_Bank_Printer.ttf);
 }
+
+body
+{
+	font-family:fake-receipt;
+}
+
+h1 
+{
+	font-family:fake-receipt;
+	font-size: 400%;
+}
+h2
+{
+	font-family:fake-receipt;
+	font-size: 200%;
+	text-align: center;
+}
+p 
+{
+	font-family:fake-receipt;
+	font-size: 200%;
+}
+p2
+{
+	font-family:fake-receipt;
+	color: orange;
+}
+
+img 
+{
+	height:40%;
+	width:auto;
+}
+
+.game
+{
+	position: relative;
+	display: table;
+	display: flex;
+	align-items: center;
+	margin-bottom: 20pt;
+	width: 95%;
+	background-color:ededed;
+	color:black;
+}
+
+.game p
+{
+	font-family:fake-receipt;
+}
+
+gameright
+{
+	float:right;
+}
+
+.gametext
+{
+	margin:10pt;
+}
+
+.footnote
+{
+	text-align: center;
+	height:10%;
+	width: 90%;
+	color: 505151;
+}
+
+a
+{
+	colour: black;
+	text-decoration:none;
+}
+
+a:visited
+{
+	colour: black;
+}
+
 </style>
 </head>
 
@@ -39,22 +101,34 @@ height: 100%
 
 <p>Computer Science Student <p2>C# C++</p2></p></center>
 
-<div class="gameDiv">
+<h2>Games</h2>
+
+<a href="https://loaffal.itch.io/firestarter">
+<div class="game">
 <img src="firestarter.png" alt="Cover image for Firestarter" style="float:left">
 
+<div class="gametext">
 <p>Firestarter</p>
 </div>
-
-<br></br>
-
-<div class="gameDiv">
-<img src="watery_graves.png" alt="Cover image for Watery Graves" style="float:right">
-
-<p3>Watery Graves</p3>
 </div>
+</a>
 
-<br></br>
+
+<a href="https://loaffal.itch.io/watery-graves">
+<div class="game">
+<img src="watery_graves.png" alt="Cover image for Watery Graves" style="float:right">
+<div class="gametext">
+<p>Watery Graves</p>
+</div>
+</div>
+</a>
+
 <a href = https://ad-temp.github.io/page1.html>page 1</a>
 <br></br>
 <a href = https://ad-temp.github.io/page2.html>page 2</a>
+
+<div class="footnote">
+font: https://www.dafont.com/fake-receipt.font
+</div>
+
 </html>
