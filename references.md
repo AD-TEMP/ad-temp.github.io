@@ -1,3 +1,5 @@
+## Portfolio examples
+
 https://gamedev.amy-portfolio.com/
 
 https://www.iamdeantate.com/
@@ -15,3 +17,7 @@ https://tomorrowcorporation.com/
 https://www.danielmullinsgames.com/
 
 https://jumpovertheage.com/
+
+# HTML/CSS
+
+https://css-tricks.com/grainy-gradients/
