@@ -6,13 +6,13 @@
 @font-face
 {
 	font-family: fake-receipt;
-	src: url(Fake-Receipt.otf);
+	src: url(fonts/Fake-Receipt.otf);
 }
 
 @font-face
 {
 	font-family: bank;
-	src: url(F25_Bank_Printer.ttf);
+	src: url(fonts/F25_Bank_Printer.ttf);
 }
 
 body
@@ -22,12 +22,10 @@ body
 
 h1 
 {
-	font-family:fake-receipt;
 	font-size: 400%;
 }
 h2
 {
-	font-family:fake-receipt;
 	font-size: 200%;
 	text-align: center;
 }
@@ -56,13 +54,12 @@ img
 	align-items: center;
 	margin-bottom: 20pt;
 	width: 95%;
-	background-color:ededed;
-	color:black;
+	background-color: ededed;
 }
 
 .game p
 {
-	font-family:bank;
+	font-family:fake-receipt;
 }
 
 gameright
@@ -72,7 +69,16 @@ gameright
 
 .gametext
 {
+	color:black;
 	margin:10pt;
+}
+
+.noise {
+  /* ... */
+	background:
+    linear-gradient(to right, #ededed, transparent),
+    url(noise.svg);
+	filter: contrast(170%) brightness(1000%);  
 }
 
 .footnote
@@ -96,10 +102,13 @@ a:visited
 
 </style>
 </head>
-
+<body>
 <center><h1>A. Draper</h1>
 
-<p>Computer Science Student <p2>C# C++</p2></p></center>
+<p>Computer Science Student & Aspiring Gamedev</p>
+<p2>C# C++</p2>
+
+</center>
 
 <h2>Games</h2>
 
@@ -131,4 +140,5 @@ a:visited
 font: https://www.dafont.com/fake-receipt.font
 </div>
 
+</body>
 </html>

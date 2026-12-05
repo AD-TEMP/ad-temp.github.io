@@ -1,0 +1,39 @@
+<html>
+
+<head>
+<style>
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: black;
+}
+
+svg {
+  width: 200px;
+  height: 200px;
+}
+
+.noise {
+  /* ... */
+  background:
+    linear-gradient(to right, blue, transparent),
+    url(noise.svg);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="noise">
+
+</div>
+
+</body>
+</html>
+
