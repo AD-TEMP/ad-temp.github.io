@@ -3,6 +3,11 @@
 <head>
 <style>
 
+:root
+{
+	--div-colour="black";
+}
+
 body {
   margin: 0;
   padding: 0;
@@ -10,7 +15,7 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: black;
+  background-color: purple;
 }
 
 svg {
@@ -18,11 +23,90 @@ svg {
   height: 200px;
 }
 
+.big 
+{
+	width: 400px;
+    height: 200px;
+}
+
 .noise {
   /* ... */
+  height:100%;
   background:
     linear-gradient(to right, blue, transparent),
-    url(noise.svg);
+    url(w3noise.svg);
+}
+
+section {
+  position: relative;
+  width: 250px;
+}
+
+
+.ground {
+  position: absolute;
+  width: 150%;
+  height: 140px;
+  bottom: -10px;
+  left: -65%;
+  transform: rotateZ(7deg);
+  mix-blend-mode: multiply;
+}
+
+.ground-shadow {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, navy, rgba(0, 0, 0, 0)), 
+  url(w3noise.svg);
+  filter: contrast(150%) brightness(700%);
+}
+
+.fade-block {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+}
+
+.fade {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, navy, rgba(0, 0, 0, 0)), 
+  url(w3noise.svg);
+  filter: contrast(150%) brightness(700%);
+}
+
+.overlay {
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background: moccasin;
+	mix-blend-mode: multiply;
+}
+
+
+.isolate {
+	isolation: isolate;
+	position: absolute;
+	width: 100%;
+	height: 100%;
+}
+
+
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+section {
+  position: relative;
+  width: 400px;
+  height: 100px;
 }
 
 </style>
@@ -30,9 +114,24 @@ svg {
 
 <body>
 
-<div class="noise">
-<p> here? </p>
+<section>
+<div class="fade-block">
+<div class="fade">
+<div class="big">
+<p>here</p>
 </div>
+</div>
+</div>
+
+</section>
+
+<section>
+<div class="ground">
+<div class="ground-shadow">
+</div>
+</div>
+
+</section>
 
 </body>
 </html>
